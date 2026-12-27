@@ -1,0 +1,21 @@
+<resources>
+
+    <string name="app_name">Handson12</string>
+
+    <string name="app_title">Multi-Language App</string>
+
+    <string name="welcome_message">Welcome to our application!</string>
+
+    <string name="current_language">Your device language is: %1$s</string>
+
+    <string name="current_language_default">Your device language is: English</string>
+
+    <string name="description">
+        This app automatically displays content based on your device language settings.
+    </string>
+
+    <string name="i18n_message">
+        Internationalization (i18n) makes applications accessible to users around the world.
+    </string>
+
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">హ్యాండ్సన్ 12</string>
+
+    <string name="app_title">బహుభాషా యాప్</string>
+
+    <string name="welcome_message">
+        మా అప్లికేషన్‌కు స్వాగతం!
+    </string>
+
+    <string name="current_language">
+        మీ పరికరం భాష: %1$s
+    </string>
+
+    <string name="current_language_default">
+        మీ పరికరం భాష: తెలుగు
+    </string>
+
+    <string name="description">
+        ఈ యాప్ మీ పరికర భాషా సెట్టింగ్‌ల ఆధారంగా కంటెంట్‌ను స్వయంచాలకంగా ప్రదర్శిస్తుంది.
+    </string>
+
+    <string name="i18n_message">
+        అంతర్జాతీయీకరణ (i18n) ప్రపంచవ్యాప్తంగా ఉన్న వినియోగదారులకు అప్లికేషన్‌లను అందుబాటులోకి తీసుకువస్తుంది.
+    </string>
+
+</resources>

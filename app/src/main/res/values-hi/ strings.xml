@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">हैंडसन 12</string>
+
+    <string name="app_title">बहुभाषी ऐप</string>
+
+    <string name="welcome_message">
+        हमारे एप्लिकेशन में आपका स्वागत है!
+    </string>
+
+    <string name="current_language">
+        आपके डिवाइस की भाषा: %1$s
+    </string>
+
+    <string name="current_language_default">
+        आपके डिवाइस की भाषा: हिंदी
+    </string>
+
+    <string name="description">
+        यह ऐप आपके डिवाइस की भाषा सेटिंग के आधार पर सामग्री को स्वचालित रूप से प्रदर्शित करता है।
+    </string>
+
+    <string name="i18n_message">
+        अंतर्राष्ट्रीयकरण (i18n) दुनिया भर के उपयोगकर्ताओं के लिए एप्लिकेशन को सुलभ बनाता है।
+    </string>
+
+</resources>
